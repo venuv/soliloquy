@@ -2,7 +2,7 @@
 
 ## Deployment
 
-- **NEVER run `fly deploy` directly.** All deployments must go through the `/ship` skill.
+- **NEVER run `fly deploy` directly.** All deployments must go through the `/deploy` skill (formerly `/ship`; renamed to avoid Claude Code's built-in /ship).
 - Do not deploy uncommitted changes. Code must be committed and pushed to `origin/main` before deploying.
 
 ## Beats Mode

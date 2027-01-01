@@ -11,6 +11,7 @@ import MorningMuse from './components/MorningMuse'
 import DailyNews from './components/DailyNews'
 import LivePerformances from './components/LivePerformances'
 import Onboarding, { shouldShowOnboarding } from './components/Onboarding'
+import FeedbackNudge from './components/FeedbackNudge'
 
 // Auth Context
 const AuthContext = createContext(null)
@@ -155,6 +156,7 @@ function App() {
   return (
     <AuthContext.Provider value={{ userKey, login, logout }}>
       {showTour && <Onboarding onDone={() => setShowTour(false)} />}
+      {userKey && !showTour && <FeedbackNudge />}
       <Routes>
         <Route path="/login" element={userKey ? <Navigate to="/" /> : <Login />} />
         <Route path="/" element={userKey ? <Home /> : <Navigate to="/login" />} />

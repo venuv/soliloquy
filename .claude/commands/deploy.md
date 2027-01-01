@@ -1,4 +1,4 @@
-# Ship: Test, Commit, Push, Deploy, Verify
+# Deploy: Test, Commit, Push, Deploy, Verify
 
 Project-scoped deployment pipeline for soliloquy-master.
 

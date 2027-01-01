@@ -4,6 +4,7 @@ import { useAuth, api, trackEvent } from '../App'
 import { LogOut, BarChart2, KeyRound, Send } from 'lucide-react'
 import useIsMobile from '../hooks/useIsMobile'
 import RequestContent from './RequestContent'
+import { FEEDBACK_EMAIL } from './FeedbackNudge'
 import './Home.css'
 
 export default function Home() {
@@ -635,10 +636,18 @@ export default function Home() {
         borderTop: '1px solid rgba(0,0,0,0.06)',
         display: 'flex',
         justifyContent: 'space-between',
+        flexWrap: 'wrap',
+        gap: '0.5rem 1.5rem',
         fontSize: '0.75rem',
         color: '#9a9a9a'
       }}>
         <span>Soliloquy Master</span>
+        <span>
+          Comments &amp; feature requests:{' '}
+          <a href={`mailto:${FEEDBACK_EMAIL}?subject=Soliloquy%20Master%20feedback`} style={{ color: '#2a4a5e' }}>
+            {FEEDBACK_EMAIL}
+          </a>
+        </span>
         <span>A tool for the aspiring player</span>
       </footer>
     </div>
